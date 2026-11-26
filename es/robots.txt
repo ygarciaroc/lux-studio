@@ -1,1 +1,5 @@
-// for google
+
+User-agent: *
+Allow: /
+
+Sitemap: https://luxstudio-co.pages.dev/sitemap.xml
